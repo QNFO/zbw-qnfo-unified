@@ -2,7 +2,7 @@
 
 **Project:** Zitterbewegung from Archimedean Puzzle to Adelic Observable — Unified Research Program  
 **Slug:** `zbw-qnfo-unified`  
-**Status:** Phase 0 — Project Initialization  
+**Status:** Phase 3 — Active Execution (Phases 0-2 complete, Phases 3-6 pending, Phases 7-8 planned)  
 **Date:** 2026-07-26  
 
 ---
@@ -48,7 +48,7 @@ To resolve all six open questions identified by the ZBW QNFO Synthesis (2026-07-
 | 0.4 | KG + memory seed | Project logged to durable memory | `search_memories` returns project entry |
 | 0.5 | Phase 0 closeout | Commit, tag (`v0.1-phase0`), push | Pre-flight P1-P11 checklist passed |
 
-### Phase 1: Due Diligence — Cross-Reference Discovery (→ v0.2-phase1-dd)
+### Phase 1: Due Diligence — Cross-Reference Discovery ✅ COMPLETE (→ v0.2-phase1-dd)
 | WBS | Task | Output | Gate |
 |:----|:-----|:-------|:-----|
 | 1.1 | KG query for all 6 open questions | KG cross-reference report | ≥2 existing QNFO papers matched |
@@ -57,7 +57,7 @@ To resolve all six open questions identified by the ZBW QNFO Synthesis (2026-07-
 | 1.4 | Symmetry template populated | Supporting + Constraining sections | Both sections non-empty |
 | 1.5 | Due diligence report | `artifacts/due-diligence.md` | All gates passed |
 
-### Phase 2: Silent Parameter Principle — Formal Proof (→ v0.3-phase2-spp)
+### Phase 2: Silent Parameter Principle — Formal Proof ✅ COMPLETE (→ v0.3-phase2-spp)
 | WBS | Task | Output | Gate |
 |:----|:-----|:-------|:-----|
 | 2.1 | Formalize SU(2) representation theory | Theorem statement, Clebsch-Gordan verification | CG coefficients match for tensor product decompositions |
