@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "amp_diff": 4.440892098500626e-16,
+  "adj_diff": 0,
+  "true_mst_diff": 0,
+  "delta_dirac": 5000000018.0904875,
+  "delta_fw": 5000000017.834822,
+  "edges_dirac": 2400,
+  "edges_fw": 2400,
+  "n_states": 100
+}

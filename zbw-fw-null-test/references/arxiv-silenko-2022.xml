@@ -1,0 +1,760 @@
+﻿<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2206.14901v1</id>
+    <title>Exact quantum-mechanical equations for particle beams</title>
+    <updated>2022-06-29T20:39:36Z</updated>
+    <link href="https://arxiv.org/abs/2206.14901v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2206.14901v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>The exact quantum-mechanical equations for beams of free particles including photons and for beams of Dirac and spin-1 particles in a uniform magnetic field have been derived. These equations present the exact generalizations of the well-known paraxial equations in optics (exact Helmholtz equation for light beams) and particle physics and of the previously obtained paraxial equation for a Dirac particle in a uniform magnetic field. Some basic properties of exact wave eigenfunctions of particle beams have been determined.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2022-06-29T20:39:36Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">4 pages</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Modern Physics Letters A, Vol. 37, No. 16 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1142/S0217732322500973</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S0217732322500973" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2207.14105v1</id>
+    <title>Production of twisted particles in magnetic fields</title>
+    <updated>2022-07-28T14:20:36Z</updated>
+    <link href="https://arxiv.org/abs/2207.14105v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2207.14105v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>The use of a (quasi)uniform magnetic field opens new possibilities for a production of twisted particles having orbital angular momenta. Quantum states suitable for a production of charged particles in a uniform magnetic field are determined. The particle penetration from a solenoid to vacuum or another solenoid is analyzed in detail. Experiments allowing one successful discoveries of twisted positrons and positroniums are developed. We find a new effect of increasing a uncertainty of phase of the particle rotation with the distance passed by the particle in the solenoid. This effect leads to exciting new possibilities of production of twisted particles in real solenoids without additional devices like particle sources.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2022-07-28T14:20:36Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Liping Zou</name>
+    </author>
+    <author>
+      <name>Pengming Zhang</name>
+    </author>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2204.00427v3</id>
+    <title>General relativity effects in precision spin experimental tests of fundamental symmetries</title>
+    <updated>2023-04-05T09:16:10Z</updated>
+    <link href="https://arxiv.org/abs/2204.00427v3" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2204.00427v3" rel="related" type="application/pdf" title="pdf" />
+    <summary>A search for the $P$- and $CP(T)$-violating electric dipole moments (EDM) of atoms, particles and nuclei with sensitivity up to $10^{-15}$ in units of magnetic dipole moments, allowed by all discrete symmetries, is one of the topical problems of modern physics. According to Sakharov, $CP$-violation is one of the three key criteria of baryogenesis in generally accepted paradigm of the Big Bang cosmology. All three criteria are supported by the Standard Model (SM), but it fails to describe the observed baryon asymmetry of the Universe. This is regarded a strong argument in favor of existence of $CP$-symmetry breaking mechanisms beyond minimal SM, which can lead to measurable EDMs of atoms, particles and nuclei. Direct searches for EDM of charged particles and nuclei are possible only in storage rings (COSY, NICA). After successful studies by the JEDI collaboration at the COSY synchrotron, at the forefront is a search for the proton EDM in an electrostatic storage ring with the proton spin frozen at the magic energy with projected sensitivity $d_p\sim 10^{-29}\,e\cdot$cm. Following a brief introduction to the $CP$-violation physics and the baryogenesis, the review presents a detailed discussion of significant contributions to the spin dynamics from the terrestrial gravity along with the new effects of Earth's rotation in ultrasensitive searches for the EDM of charged particles and neutrons. Quite remarkably, for the projected sensitivity to the proton EDM, these false EDM effects can by one to two orders of magnitude exceed the signal of the proton EDM, and become comparable to an EDM contribution in experiments with ultracold neutrons. We also discuss the role of a precessing spin as a detector of the axion-like dark matter, and consider applications of the quantum gravitational anomalies to the dense matter hydrodynamics and the spin phenomena in the non-central nuclear collisions.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="nucl-th" scheme="http://arxiv.org/schemas/atom" />
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2022-04-01T13:32:42Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">48 pages, no figures, Revtex, minor editing with misprints removed, reference list updated, abstract shortened to fit arxiv limit</arxiv:comment>
+    <arxiv:primary_category term="hep-th" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Usp. 66, 109-147 (2023)</arxiv:journal_ref>
+    <author>
+      <name>Sergey N. Vergeles</name>
+    </author>
+    <author>
+      <name>Nikolai N. Nikolaev</name>
+    </author>
+    <author>
+      <name>Yuri N. Obukhov</name>
+    </author>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <author>
+      <name>Oleg V. Teryaev</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.3367/UFNe.2021.09.039074</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3367/UFNe.2021.09.039074" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2205.00830v1</id>
+    <title>The storage ring proton EDM experiment</title>
+    <updated>2022-04-25T06:41:57Z</updated>
+    <link href="https://arxiv.org/abs/2205.00830v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2205.00830v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>We describe a proposal to search for an intrinsic electric dipole moment (EDM) of the proton with a sensitivity of \targetsens, based on the vertical rotation of the polarization of a stored proton beam. The New Physics reach is of order $10^~3$TeV mass scale. Observation of the proton EDM provides the best probe of CP-violation in the Higgs sector, at a level of sensitivity that may be inaccessible to electron-EDM experiments. The improvement in the sensitivity to $θ_{QCD}$, a parameter crucial in axion and axion dark matter physics, is about three orders of magnitude.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom" />
+    <published>2022-04-25T06:41:57Z</published>
+    <arxiv:primary_category term="hep-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Jim Alexander</name>
+    </author>
+    <author>
+      <name>Vassilis Anastassopoulos</name>
+    </author>
+    <author>
+      <name>Rick Baartman</name>
+    </author>
+    <author>
+      <name>Stefan Baeßler</name>
+    </author>
+    <author>
+      <name>Franco Bedeschi</name>
+    </author>
+    <author>
+      <name>Martin Berz</name>
+    </author>
+    <author>
+      <name>Michael Blaskiewicz</name>
+    </author>
+    <author>
+      <name>Themis Bowcock</name>
+    </author>
+    <author>
+      <name>Kevin Brown</name>
+    </author>
+    <author>
+      <name>Dmitry Budker</name>
+    </author>
+    <author>
+      <name>Sergey Burdin</name>
+    </author>
+    <author>
+      <name>Brendan C. Casey</name>
+    </author>
+    <author>
+      <name>Gianluigi Casse</name>
+    </author>
+    <author>
+      <name>Giovanni Cantatore</name>
+    </author>
+    <author>
+      <name>Timothy Chupp</name>
+    </author>
+    <author>
+      <name>Hooman Davoudiasl</name>
+    </author>
+    <author>
+      <name>Dmitri Denisov</name>
+    </author>
+    <author>
+      <name>Milind V. Diwan</name>
+    </author>
+    <author>
+      <name>George Fanourakis</name>
+    </author>
+    <author>
+      <name>Antonios Gardikiotis</name>
+    </author>
+    <author>
+      <name>Claudio Gatti</name>
+    </author>
+    <author>
+      <name>James Gooding</name>
+    </author>
+    <author>
+      <name>Renee Fatemi</name>
+    </author>
+    <author>
+      <name>Wolfram Fischer</name>
+    </author>
+    <author>
+      <name>Peter Graham</name>
+    </author>
+    <author>
+      <name>Frederick Gray</name>
+    </author>
+    <author>
+      <name>Selcuk Haciomeroglu</name>
+    </author>
+    <author>
+      <name>Georg H. Hoffstaetter</name>
+    </author>
+    <author>
+      <name>Haixin Huang</name>
+    </author>
+    <author>
+      <name>Marco Incagli</name>
+    </author>
+    <author>
+      <name>Hoyong Jeong</name>
+    </author>
+    <author>
+      <name>David Kaplan</name>
+    </author>
+    <author>
+      <name>Marin Karuza</name>
+    </author>
+    <author>
+      <name>David Kawall</name>
+    </author>
+    <author>
+      <name>On Kim</name>
+    </author>
+    <author>
+      <name>Ivan Koop</name>
+    </author>
+    <author>
+      <name>Valeri Lebedev</name>
+    </author>
+    <author>
+      <name>Jonathan Lee</name>
+    </author>
+    <author>
+      <name>Soohyung Lee</name>
+    </author>
+    <author>
+      <name>Alberto Lusiani</name>
+    </author>
+    <author>
+      <name>William J. Marciano</name>
+    </author>
+    <author>
+      <name>Marios Maroudas</name>
+    </author>
+    <author>
+      <name>Andrei Matlashov</name>
+    </author>
+    <author>
+      <name>Francois Meot</name>
+    </author>
+    <author>
+      <name>James P. Miller</name>
+    </author>
+    <author>
+      <name>William M. Morse</name>
+    </author>
+    <author>
+      <name>James Mott</name>
+    </author>
+    <author>
+      <name>Zhanibek Omarov</name>
+    </author>
+    <author>
+      <name>Cenap Ozben</name>
+    </author>
+    <author>
+      <name>SeongTae Park</name>
+    </author>
+    <author>
+      <name>Giovanni Maria Piacentino</name>
+    </author>
+    <author>
+      <name>Boris Podobedov</name>
+    </author>
+    <author>
+      <name>Matthew Poelker</name>
+    </author>
+    <author>
+      <name>Dinko Pocanic</name>
+    </author>
+    <author>
+      <name>Joe Price</name>
+    </author>
+    <author>
+      <name>Deepak Raparia</name>
+    </author>
+    <author>
+      <name>Surjeet Rajendran</name>
+    </author>
+    <author>
+      <name>Sergio Rescia</name>
+    </author>
+    <author>
+      <name>B. Lee Roberts</name>
+    </author>
+    <author>
+      <name>Yannis K. Semertzidis</name>
+    </author>
+    <author>
+      <name>Alexander Silenko</name>
+    </author>
+    <author>
+      <name>Amarjit Soni</name>
+    </author>
+    <author>
+      <name>Edward Stephenson</name>
+    </author>
+    <author>
+      <name>Riad Suleiman</name>
+    </author>
+    <author>
+      <name>Michael Syphers</name>
+    </author>
+    <author>
+      <name>Pia Thoerngren</name>
+    </author>
+    <author>
+      <name>Volodya Tishchenko</name>
+    </author>
+    <author>
+      <name>Nicholaos Tsoupas</name>
+    </author>
+    <author>
+      <name>Spyros Tzamarias</name>
+    </author>
+    <author>
+      <name>Alessandro Variola</name>
+    </author>
+    <author>
+      <name>Graziano Venanzoni</name>
+    </author>
+    <author>
+      <name>Eva Vilella</name>
+    </author>
+    <author>
+      <name>Joost Vossebeld</name>
+    </author>
+    <author>
+      <name>Peter Winter</name>
+    </author>
+    <author>
+      <name>Eunil Won</name>
+    </author>
+    <author>
+      <name>Anatoli Zelenski</name>
+    </author>
+    <author>
+      <name>Konstantin Zioutas</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2203.08103v2</id>
+    <title>Electric dipole moments and the search for new physics</title>
+    <updated>2022-04-04T15:57:46Z</updated>
+    <link href="https://arxiv.org/abs/2203.08103v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2203.08103v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>Static electric dipole moments of nondegenerate systems probe mass scales for physics beyond the Standard Model well beyond those reached directly at high energy colliders. Discrimination between different physics models, however, requires complementary searches in atomic-molecular-and-optical, nuclear and particle physics. In this report, we discuss the current status and prospects in the near future for a compelling suite of such experiments, along with developments needed in the encompassing theoretical framework.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-lat" scheme="http://arxiv.org/schemas/atom" />
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom" />
+    <category term="nucl-th" scheme="http://arxiv.org/schemas/atom" />
+    <published>2022-03-15T17:30:26Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">Contribution to Snowmass 2021; updated with community edits and endorsements</arxiv:comment>
+    <arxiv:primary_category term="hep-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Ricardo Alarcon</name>
+    </author>
+    <author>
+      <name>Jim Alexander</name>
+    </author>
+    <author>
+      <name>Vassilis Anastassopoulos</name>
+    </author>
+    <author>
+      <name>Takatoshi Aoki</name>
+    </author>
+    <author>
+      <name>Rick Baartman</name>
+    </author>
+    <author>
+      <name>Stefan Baeßler</name>
+    </author>
+    <author>
+      <name>Larry Bartoszek</name>
+    </author>
+    <author>
+      <name>Douglas H. Beck</name>
+    </author>
+    <author>
+      <name>Franco Bedeschi</name>
+    </author>
+    <author>
+      <name>Robert Berger</name>
+    </author>
+    <author>
+      <name>Martin Berz</name>
+    </author>
+    <author>
+      <name>Hendrick L. Bethlem</name>
+    </author>
+    <author>
+      <name>Tanmoy Bhattacharya</name>
+    </author>
+    <author>
+      <name>Michael Blaskiewicz</name>
+    </author>
+    <author>
+      <name>Thomas Blum</name>
+    </author>
+    <author>
+      <name>Themis Bowcock</name>
+    </author>
+    <author>
+      <name>Anastasia Borschevsky</name>
+    </author>
+    <author>
+      <name>Kevin Brown</name>
+    </author>
+    <author>
+      <name>Dmitry Budker</name>
+    </author>
+    <author>
+      <name>Sergey Burdin</name>
+    </author>
+    <author>
+      <name>Brendan C. Casey</name>
+    </author>
+    <author>
+      <name>Gianluigi Casse</name>
+    </author>
+    <author>
+      <name>Giovanni Cantatore</name>
+    </author>
+    <author>
+      <name>Lan Cheng</name>
+    </author>
+    <author>
+      <name>Timothy Chupp</name>
+    </author>
+    <author>
+      <name>Vince Cianciolo</name>
+    </author>
+    <author>
+      <name>Vincenzo Cirigliano</name>
+    </author>
+    <author>
+      <name>Steven M. Clayton</name>
+    </author>
+    <author>
+      <name>Chris Crawford</name>
+    </author>
+    <author>
+      <name>B. P. Das</name>
+    </author>
+    <author>
+      <name>Hooman Davoudiasl</name>
+    </author>
+    <author>
+      <name>Jordy de Vries</name>
+    </author>
+    <author>
+      <name>David DeMille</name>
+    </author>
+    <author>
+      <name>Dmitri Denisov</name>
+    </author>
+    <author>
+      <name>Milind V. Diwan</name>
+    </author>
+    <author>
+      <name>John M. Doyle</name>
+    </author>
+    <author>
+      <name>Jonathan Engel</name>
+    </author>
+    <author>
+      <name>George Fanourakis</name>
+    </author>
+    <author>
+      <name>Renee Fatemi</name>
+    </author>
+    <author>
+      <name>Bradley W. Filippone</name>
+    </author>
+    <author>
+      <name>Victor V. Flambaum</name>
+    </author>
+    <author>
+      <name>Timo Fleig</name>
+    </author>
+    <author>
+      <name>Nadia Fomin</name>
+    </author>
+    <author>
+      <name>Wolfram Fischer</name>
+    </author>
+    <author>
+      <name>Gerald Gabrielse</name>
+    </author>
+    <author>
+      <name>R. F. Garcia Ruiz</name>
+    </author>
+    <author>
+      <name>Antonios Gardikiotis</name>
+    </author>
+    <author>
+      <name>Claudio Gatti</name>
+    </author>
+    <author>
+      <name>Andrew Geraci</name>
+    </author>
+    <author>
+      <name>James Gooding</name>
+    </author>
+    <author>
+      <name>Bob Golub</name>
+    </author>
+    <author>
+      <name>Peter Graham</name>
+    </author>
+    <author>
+      <name>Frederick Gray</name>
+    </author>
+    <author>
+      <name>W. Clark Griffith</name>
+    </author>
+    <author>
+      <name>Selcuk Haciomeroglu</name>
+    </author>
+    <author>
+      <name>Gerald Gwinner</name>
+    </author>
+    <author>
+      <name>Steven Hoekstra</name>
+    </author>
+    <author>
+      <name>Georg H. Hoffstaetter</name>
+    </author>
+    <author>
+      <name>Haixin Huang</name>
+    </author>
+    <author>
+      <name>Nicholas R. Hutzler</name>
+    </author>
+    <author>
+      <name>Marco Incagli</name>
+    </author>
+    <author>
+      <name>Takeyasu M. Ito</name>
+    </author>
+    <author>
+      <name>Taku Izubuchi</name>
+    </author>
+    <author>
+      <name>Andrew M. Jayich</name>
+    </author>
+    <author>
+      <name>Hoyong Jeong</name>
+    </author>
+    <author>
+      <name>David Kaplan</name>
+    </author>
+    <author>
+      <name>Marin Karuza</name>
+    </author>
+    <author>
+      <name>David Kawall</name>
+    </author>
+    <author>
+      <name>On Kim</name>
+    </author>
+    <author>
+      <name>Ivan Koop</name>
+    </author>
+    <author>
+      <name>Wolfgang Korsch</name>
+    </author>
+    <author>
+      <name>Ekaterina Korobkina</name>
+    </author>
+    <author>
+      <name>Valeri Lebedev</name>
+    </author>
+    <author>
+      <name>Jonathan Lee</name>
+    </author>
+    <author>
+      <name>Soohyung Lee</name>
+    </author>
+    <author>
+      <name>Ralf Lehnert</name>
+    </author>
+    <author>
+      <name>Kent K. H. Leung</name>
+    </author>
+    <author>
+      <name>Chen-Yu Liu</name>
+    </author>
+    <author>
+      <name>Joshua Long</name>
+    </author>
+    <author>
+      <name>Alberto Lusiani</name>
+    </author>
+    <author>
+      <name>William J. Marciano</name>
+    </author>
+    <author>
+      <name>Marios Maroudas</name>
+    </author>
+    <author>
+      <name>Andrei Matlashov</name>
+    </author>
+    <author>
+      <name>Nobuyuki Matsumoto</name>
+    </author>
+    <author>
+      <name>Richard Mawhorter</name>
+    </author>
+    <author>
+      <name>Francois Meot</name>
+    </author>
+    <author>
+      <name>Emanuele Mereghetti</name>
+    </author>
+    <author>
+      <name>James P. Miller</name>
+    </author>
+    <author>
+      <name>William M. Morse</name>
+    </author>
+    <author>
+      <name>James Mott</name>
+    </author>
+    <author>
+      <name>Zhanibek Omarov</name>
+    </author>
+    <author>
+      <name>Luis A. Orozco</name>
+    </author>
+    <author>
+      <name>Christopher M. O'Shaughnessy</name>
+    </author>
+    <author>
+      <name>Cenap Ozben</name>
+    </author>
+    <author>
+      <name>SeongTae Park</name>
+    </author>
+    <author>
+      <name>Robert W. Pattie</name>
+    </author>
+    <author>
+      <name>Alexander N. Petrov</name>
+    </author>
+    <author>
+      <name>Giovanni Maria Piacentino</name>
+    </author>
+    <author>
+      <name>Bradley R. Plaster</name>
+    </author>
+    <author>
+      <name>Boris Podobedov</name>
+    </author>
+    <author>
+      <name>Matthew Poelker</name>
+    </author>
+    <author>
+      <name>Dinko Pocanic</name>
+    </author>
+    <author>
+      <name>V. S. Prasannaa</name>
+    </author>
+    <author>
+      <name>Joe Price</name>
+    </author>
+    <author>
+      <name>Michael J. Ramsey-Musolf</name>
+    </author>
+    <author>
+      <name>Deepak Raparia</name>
+    </author>
+    <author>
+      <name>Surjeet Rajendran</name>
+    </author>
+    <author>
+      <name>Matthew Reece</name>
+    </author>
+    <author>
+      <name>Austin Reid</name>
+    </author>
+    <author>
+      <name>Sergio Rescia</name>
+    </author>
+    <author>
+      <name>Adam Ritz</name>
+    </author>
+    <author>
+      <name>B. Lee Roberts</name>
+    </author>
+    <author>
+      <name>Marianna S. Safronova</name>
+    </author>
+    <author>
+      <name>Yasuhiro Sakemi</name>
+    </author>
+    <author>
+      <name>Philipp Schmidt-Wellenburg</name>
+    </author>
+    <author>
+      <name>Andrea Shindler</name>
+    </author>
+    <author>
+      <name>Yannis K. Semertzidis</name>
+    </author>
+    <author>
+      <name>Alexander Silenko</name>
+    </author>
+    <author>
+      <name>Jaideep T. Singh</name>
+    </author>
+    <author>
+      <name>Leonid V. Skripnikov</name>
+    </author>
+    <author>
+      <name>Amarjit Soni</name>
+    </author>
+    <author>
+      <name>Edward Stephenson</name>
+    </author>
+    <author>
+      <name>Riad Suleiman</name>
+    </author>
+    <author>
+      <name>Ayaki Sunaga</name>
+    </author>
+    <author>
+      <name>Michael Syphers</name>
+    </author>
+    <author>
+      <name>Sergey Syritsyn</name>
+    </author>
+    <author>
+      <name>M. R. Tarbutt</name>
+    </author>
+    <author>
+      <name>Pia Thoerngren</name>
+    </author>
+    <author>
+      <name>Rob G. E. Timmermans</name>
+    </author>
+    <author>
+      <name>Volodya Tishchenko</name>
+    </author>
+    <author>
+      <name>Anatoly V. Titov</name>
+    </author>
+    <author>
+      <name>Nikolaos Tsoupas</name>
+    </author>
+    <author>
+      <name>Spyros Tzamarias</name>
+    </author>
+    <author>
+      <name>Alessandro Variola</name>
+    </author>
+    <author>
+      <name>Graziano Venanzoni</name>
+    </author>
+    <author>
+      <name>Eva Vilella</name>
+    </author>
+    <author>
+      <name>Joost Vossebeld</name>
+    </author>
+    <author>
+      <name>Peter Winter</name>
+    </author>
+    <author>
+      <name>Eunil Won</name>
+    </author>
+    <author>
+      <name>Anatoli Zelenski</name>
+    </author>
+    <author>
+      <name>Tanya Zelevinsky</name>
+    </author>
+    <author>
+      <name>Yan Zhou</name>
+    </author>
+    <author>
+      <name>Konstantin Zioutas</name>
+    </author>
+  </entry>

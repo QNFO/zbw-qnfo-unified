@@ -37,3 +37,6 @@ keys.json
 *.tmp
 *.bak
 ~$*
+
+# --- Cloudflare Workers temp cache (never commit) ---
+.wrangler/

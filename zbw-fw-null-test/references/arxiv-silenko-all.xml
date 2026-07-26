@@ -1,0 +1,893 @@
+﻿<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2607.03747v1</id>
+    <title>The influence of the transverse electric field on accelerating vortex state in the axisymmetric electric field</title>
+    <updated>2026-07-04T07:40:06Z</updated>
+    <link href="https://arxiv.org/abs/2607.03747v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2607.03747v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>The relativistic vortex states of massive charged particles propagating in non-uniform axisymmetric electric field are studied. Starting from the stationary-state equation after the relativistic Foldy-Wouthuysen (FW) transformation and employing the paraxial approximation, the coupled evolution equations for the beam width, wavefront curvature, and Gouy phase are derived. The equations are solved numerically for a quadratic electrostatic potential, an immersion lens, and an einzel lens. The essential influence of the transverse field on beam evolution is demonstrated. The results provide a relativistic quantum framework for controlling accelerated vortex particle beams using electrostatic fields.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-07-04T07:40:06Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Ziyang Ding</name>
+    </author>
+    <author>
+      <name>Ziqiang Huang</name>
+    </author>
+    <author>
+      <name>Qi Meng</name>
+    </author>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <author>
+      <name>Pengming Zhang</name>
+    </author>
+    <author>
+      <name>Liping Zou</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2604.21856v1</id>
+    <title>Orbital angular momentum radiation and polarization of relativistic electrons in magnetic fields</title>
+    <updated>2026-04-23T16:51:39Z</updated>
+    <link href="https://arxiv.org/abs/2604.21856v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2604.21856v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>While spin polarization from synchrotron radiation is well established, the polarization of orbital angular momentum (OAM) in such radiative processes remains elusive. We study radiation and polarization of relativistic electrons in a uniform magnetic field, focusing on OAM polarization radiation for vortex electrons which carry intrinsic OAM. The results illustrate that transition rates are asymmetric in the low-photon-energy regime, favoring OAM decrease, analogous to the spin-flip asymmetry in the Sokolov-Ternov effect. Under these conditions, synchrotron radiation can polarize the OAM. The characteristic relaxation time and stationary-state OAM distribution are obtained analytically. The polarization of spin about \(\mathcal{P}_{\text{spin}}\) reaches \(92.38\%\), while that of \(\mathcal{P}_{\text{OAM}}\) can even approach almost unity for a large OAM; however, their polarization behaviors are different. For typical storage ring parameters, the OAM polarization time is orders of magnitude shorter than the spin polarization time. Thus, synchrotron radiation offers a mechanism for controlling vortex electron beams which carry OAM for high-energy accelerator applications.</summary>
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-04-23T16:51:39Z</published>
+    <arxiv:primary_category term="physics.acc-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Ziqiang Huang</name>
+    </author>
+    <author>
+      <name>Qi Meng</name>
+    </author>
+    <author>
+      <name>Xuan Liu</name>
+    </author>
+    <author>
+      <name>Wei Ma</name>
+    </author>
+    <author>
+      <name>Zhen Yang</name>
+    </author>
+    <author>
+      <name>Liang Lu</name>
+    </author>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <author>
+      <name>Pengming Zhang</name>
+    </author>
+    <author>
+      <name>Liping Zou</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2602.20828v2</id>
+    <title>First Experimental Limit on the Permanent Electric Dipole Moment of the Deuteron</title>
+    <updated>2026-04-28T06:35:25Z</updated>
+    <link href="https://arxiv.org/abs/2602.20828v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2602.20828v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>Permanent electric dipole moments (EDMs) provide a sensitive probe of physics beyond the Standard Model and are directly linked to additional sources of CP violation that could explain the matter-antimatter asymmetry of the universe. EDM measurements of charged particles in storage rings rely on detecting a small tilt of the invariant spin axis with respect to the ring plane. In this work, we present the experimental determination of the invariant spin axis of an ensemble of deuterons in the COoler SYnchrotron (COSY), a conventional magnetic storage ring, using a combination of a radio-frequency Wien filter, a superconducting Siberian snake and an electron-cooler solenoid. The measurements reveal tilts of a few milliradians, which are dominated by systematic effects. From the observed tilts, we derive the first experimental limit on the deuteron EDM, $|d^d|&lt; 2.5\cdot10^{-17}\,e\cdot\mathrm{cm} \; (95\%\,\text{ C.L.})$. This result demonstrates the feasibility of using storage rings to search for EDMs of charged stable hadrons and provides a foundation for future dedicated facilities.</summary>
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom" />
+    <published>2026-02-24T12:07:05Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">9 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="nucl-ex" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. Lett. 136, 241801 (2026)</arxiv:journal_ref>
+    <author>
+      <name>A. Andres</name>
+    </author>
+    <author>
+      <name>V. Hejny</name>
+    </author>
+    <author>
+      <name>A. Nass</name>
+    </author>
+    <author>
+      <name>N. N. Nikolaev</name>
+    </author>
+    <author>
+      <name>J. Pretz</name>
+    </author>
+    <author>
+      <name>F. Rathmann</name>
+    </author>
+    <author>
+      <name>V. Shmakova</name>
+    </author>
+    <author>
+      <name>J. Slim</name>
+    </author>
+    <author>
+      <name>F. Abusaif</name>
+    </author>
+    <author>
+      <name>A. Aggarwal</name>
+    </author>
+    <author>
+      <name>A. Aksentev</name>
+    </author>
+    <author>
+      <name>B. Alberdi</name>
+    </author>
+    <author>
+      <name>L. Barion</name>
+    </author>
+    <author>
+      <name>I. Bekman</name>
+    </author>
+    <author>
+      <name>M. Beyß</name>
+    </author>
+    <author>
+      <name>C. Böhme</name>
+    </author>
+    <author>
+      <name>B. Breitkreutz</name>
+    </author>
+    <author>
+      <name>N. Canale</name>
+    </author>
+    <author>
+      <name>G. Ciullo</name>
+    </author>
+    <author>
+      <name>S. Dymov</name>
+    </author>
+    <author>
+      <name>N. -O. Fröhlich</name>
+    </author>
+    <author>
+      <name>R. Gebel</name>
+    </author>
+    <author>
+      <name>M. Gaisser</name>
+    </author>
+    <author>
+      <name>K. Grigoryev</name>
+    </author>
+    <author>
+      <name>D. Grzonka</name>
+    </author>
+    <author>
+      <name>D. Gu</name>
+    </author>
+    <author>
+      <name>D. Heberling</name>
+    </author>
+    <author>
+      <name>J. Hetzel</name>
+    </author>
+    <author>
+      <name>D. Hölscher</name>
+    </author>
+    <author>
+      <name>O. Javakhishvili</name>
+    </author>
+    <author>
+      <name>A. Kacharava</name>
+    </author>
+    <author>
+      <name>V. Kamerdzhiev</name>
+    </author>
+    <author>
+      <name>S. Karanth</name>
+    </author>
+    <author>
+      <name>I. Keshelashvili</name>
+    </author>
+    <author>
+      <name>A. Kononov</name>
+    </author>
+    <author>
+      <name>K. Laihem</name>
+    </author>
+    <author>
+      <name>A. Lehrach</name>
+    </author>
+    <author>
+      <name>P. Lenisa</name>
+    </author>
+    <author>
+      <name>N. Lomidze</name>
+    </author>
+    <author>
+      <name>B. Lorentz</name>
+    </author>
+    <author>
+      <name>G. Macharashvili</name>
+    </author>
+    <author>
+      <name>A. Magiera</name>
+    </author>
+    <author>
+      <name>M. Margos</name>
+    </author>
+    <author>
+      <name>D. Mchedlishvili</name>
+    </author>
+    <author>
+      <name>A. Melnikov</name>
+    </author>
+    <author>
+      <name>F. Müller</name>
+    </author>
+    <author>
+      <name>D. Okropiridze</name>
+    </author>
+    <author>
+      <name>A. Pesce</name>
+    </author>
+    <author>
+      <name>A. Piccoli</name>
+    </author>
+    <author>
+      <name>V. Poncza</name>
+    </author>
+    <author>
+      <name>D. Prasuhn</name>
+    </author>
+    <author>
+      <name>A. Saleev</name>
+    </author>
+    <author>
+      <name>D. Shergelashvili</name>
+    </author>
+    <author>
+      <name>R. Shankar</name>
+    </author>
+    <author>
+      <name>N. Shurkhno</name>
+    </author>
+    <author>
+      <name>S. Siddique</name>
+    </author>
+    <author>
+      <name>A. Silenko</name>
+    </author>
+    <author>
+      <name>H. Soltner</name>
+    </author>
+    <author>
+      <name>R. Stassen</name>
+    </author>
+    <author>
+      <name>E. J. Stephenson</name>
+    </author>
+    <author>
+      <name>H. Ströher</name>
+    </author>
+    <author>
+      <name>M. Tabidze</name>
+    </author>
+    <author>
+      <name>G. Tagliente</name>
+    </author>
+    <author>
+      <name>V. Tempel</name>
+    </author>
+    <author>
+      <name>Y. Valdau</name>
+    </author>
+    <author>
+      <name>M. Vitz</name>
+    </author>
+    <author>
+      <name>T. Wagner</name>
+    </author>
+    <author>
+      <name>A. Wirzba</name>
+    </author>
+    <author>
+      <name>A. Wrońska</name>
+    </author>
+    <author>
+      <name>P. Wüstner</name>
+    </author>
+    <author>
+      <name>M. Żurek</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/ns3s-ld4k</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/ns3s-ld4k" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2510.03450v1</id>
+    <title>Rotation of intrinsic orbital angular momentum and the orbital Hall effect for twisted particles in arbitrary gravitational fields</title>
+    <updated>2025-10-03T19:15:12Z</updated>
+    <link href="https://arxiv.org/abs/2510.03450v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2510.03450v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>For twisted particles in arbitrary gravitational fields, the problems of the rotation of intrinsic orbital angular momentum and the orbital Hall effect are solved in the general case. We need not use the Maxwell equations in curved spacetimes for a description of twisted photons. The exact general equation rigorously defining the OAM dynamics in any Riemannian spacetimes is derived. The general description of different manifestations of the orbital Hall effect for any twisted particles is also presented. Our short analysis shows that the results obtained can find important practical applications.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <published>2025-10-03T19:15:12Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">17 pages</arxiv:comment>
+    <arxiv:primary_category term="gr-qc" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2506.18492v1</id>
+    <title>Relativistic quantum mechanics of charged vortex particles accelerated in a uniform electric field</title>
+    <updated>2025-06-23T10:44:11Z</updated>
+    <link href="https://arxiv.org/abs/2506.18492v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2506.18492v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>The relativistic quantum-mechanical description of a charged Laguerre-Gauss beam accelerated in a uniform electric field has been fulfilled. Stationary wave eigenfunctions are rigorously derived. The evolution of the beam parameters during acceleration is considered in detail. The practically important effect of extraordinary suppression of transverse spreading of the beam is discovered, carefully analyzed, and properly explained. Our results provide direct evidence that vortex particle beams can be accelerated without destroying their intrinsic vortex properties, paving the way for high-energy vortex beam applications.</summary>
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2025-06-23T10:44:11Z</published>
+    <arxiv:primary_category term="physics.acc-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Qi Meng</name>
+    </author>
+    <author>
+      <name>Ziqiang Huang</name>
+    </author>
+    <author>
+      <name>Xuan Liu</name>
+    </author>
+    <author>
+      <name>Wei Ma</name>
+    </author>
+    <author>
+      <name>Zhen Yang</name>
+    </author>
+    <author>
+      <name>Liang Lu</name>
+    </author>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <author>
+      <name>Pengming Zhang</name>
+    </author>
+    <author>
+      <name>Liping Zou</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2504.12797v2</id>
+    <title>Status of the Proton EDM Experiment (pEDM)</title>
+    <updated>2025-04-23T11:11:48Z</updated>
+    <link href="https://arxiv.org/abs/2504.12797v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2504.12797v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>The Proton EDM Experiment (pEDM) is the first direct search for the proton electric dipole moment (EDM) with the aim of being the first experiment to probe the Standard Model (SM) prediction of any particle EDM. Phase-I of pEDM will achieve $10^{-29} e\cdot$cm, improving current indirect limits by four orders of magnitude. This will establish a new standard of precision in nucleon EDM searches and offer a unique sensitivity to better understand the Strong CP problem. The experiment is ideally positioned to explore physics beyond the Standard Model (BSM), with sensitivity to axionic dark matter via the signal of an oscillating proton EDM and across a wide mass range of BSM models from $\mathcal{O}(1\text{GeV})$ to $\mathcal{O}(10^3\text{TeV})$. Utilizing the frozen-spin technique in a highly symmetric storage ring that leverages existing infrastructure at Brookhaven National Laboratory (BNL), pEDM builds upon the technological foundation and experimental expertise of the highly successful Muon $g$$-$$2$ Experiments. With significant R\&amp;D and prototyping already underway, pEDM is preparing a conceptual design report (CDR) to offer a cost-effective, high-impact path to discovering new sources of CP violation and advancing our understanding of fundamental physics. It will play a vital role in complementing the physics goals of the next-generation collider while simultaneously contributing to sustaining particle physics research and training early-career researchers during gaps between major collider operations.</summary>
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom" />
+    <published>2025-04-17T09:59:22Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">Document submitted as part of the US National Input to the European Strategy for Particle Physics Update 2026 (https://indico.cern.ch/event/1439855/contributions/6461648/). arXiv admin note: text overlap with arXiv:2205.00830</arxiv:comment>
+    <arxiv:primary_category term="hep-ex" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Jim Alexander</name>
+    </author>
+    <author>
+      <name>Vassilis Anastassopoulos</name>
+    </author>
+    <author>
+      <name>Grigor Atoian</name>
+    </author>
+    <author>
+      <name>Rick Baartman</name>
+    </author>
+    <author>
+      <name>Stefan Baeßler</name>
+    </author>
+    <author>
+      <name>Franco Bedeschi</name>
+    </author>
+    <author>
+      <name>John Benante</name>
+    </author>
+    <author>
+      <name>Martin Berz</name>
+    </author>
+    <author>
+      <name>Michael Blaskiewicz</name>
+    </author>
+    <author>
+      <name>Themis Bowcock</name>
+    </author>
+    <author>
+      <name>Kevin Brown</name>
+    </author>
+    <author>
+      <name>Dmitry Budker</name>
+    </author>
+    <author>
+      <name>Sergey Burdin</name>
+    </author>
+    <author>
+      <name>Brendan C. Casey</name>
+    </author>
+    <author>
+      <name>Gianluigi Casse</name>
+    </author>
+    <author>
+      <name>Giovanni Cantatore</name>
+    </author>
+    <author>
+      <name>Timothy Chupp</name>
+    </author>
+    <author>
+      <name>Hooman Davoudiasl</name>
+    </author>
+    <author>
+      <name>Dmitri Denisov</name>
+    </author>
+    <author>
+      <name>Bhawin Dhital</name>
+    </author>
+    <author>
+      <name>Milind V. Diwan</name>
+    </author>
+    <author>
+      <name>Renee Fatemi</name>
+    </author>
+    <author>
+      <name>George Fanourakis</name>
+    </author>
+    <author>
+      <name>Wolfram Fischer</name>
+    </author>
+    <author>
+      <name>Peter Graham</name>
+    </author>
+    <author>
+      <name>Frederick Gray</name>
+    </author>
+    <author>
+      <name>Antonios Gardikiotis</name>
+    </author>
+    <author>
+      <name>Claudio Gatti</name>
+    </author>
+    <author>
+      <name>James Gooding</name>
+    </author>
+    <author>
+      <name>Boxing Gou</name>
+    </author>
+    <author>
+      <name>Selcuk Haciomeroglu</name>
+    </author>
+    <author>
+      <name>Georg H. Hoffstaetter</name>
+    </author>
+    <author>
+      <name>Haixin Huang</name>
+    </author>
+    <author>
+      <name>Marco Incagli</name>
+    </author>
+    <author>
+      <name>Hoyong Jeong</name>
+    </author>
+    <author>
+      <name>David Kaplan</name>
+    </author>
+    <author>
+      <name>Marin Karuza</name>
+    </author>
+    <author>
+      <name>David Kawall</name>
+    </author>
+    <author>
+      <name>Alexander Keshavarzi</name>
+    </author>
+    <author>
+      <name>On Kim</name>
+    </author>
+    <author>
+      <name>Younggeun Kim</name>
+    </author>
+    <author>
+      <name>Ivan Koop</name>
+    </author>
+    <author>
+      <name>Valeri Lebedev</name>
+    </author>
+    <author>
+      <name>Jonathan Lee</name>
+    </author>
+    <author>
+      <name>Soohyung Lee</name>
+    </author>
+    <author>
+      <name>Alberto Lusiani</name>
+    </author>
+    <author>
+      <name>William J. Marciano</name>
+    </author>
+    <author>
+      <name>Marios Maroudas</name>
+    </author>
+    <author>
+      <name>Andrei Matlashov</name>
+    </author>
+    <author>
+      <name>Francois Meot</name>
+    </author>
+    <author>
+      <name>James P. Miller</name>
+    </author>
+    <author>
+      <name>William M. Morse</name>
+    </author>
+    <author>
+      <name>James Mott</name>
+    </author>
+    <author>
+      <name>Zhanibek Omarov</name>
+    </author>
+    <author>
+      <name>Cenap Ozben</name>
+    </author>
+    <author>
+      <name>Giovanni Maria Piacentino</name>
+    </author>
+    <author>
+      <name>Matthew Poelker</name>
+    </author>
+    <author>
+      <name>Dinko Pocanic</name>
+    </author>
+    <author>
+      <name>Boris Podobedov</name>
+    </author>
+    <author>
+      <name>Joe Price</name>
+    </author>
+    <author>
+      <name>Xin Qian</name>
+    </author>
+    <author>
+      <name>Surjeet Rajendran</name>
+    </author>
+    <author>
+      <name>Deepak Raparia</name>
+    </author>
+    <author>
+      <name>Sergio Rescia</name>
+    </author>
+    <author>
+      <name>B. Lee Roberts</name>
+    </author>
+    <author>
+      <name>Yannis K. Semertzidis</name>
+    </author>
+    <author>
+      <name>Alexander Silenko</name>
+    </author>
+    <author>
+      <name>Amarjit Soni</name>
+    </author>
+    <author>
+      <name>Edward Stephenson</name>
+    </author>
+    <author>
+      <name>Riad Suleiman</name>
+    </author>
+    <author>
+      <name>Michael Syphers</name>
+    </author>
+    <author>
+      <name>Pia Thoerngren</name>
+    </author>
+    <author>
+      <name>Volodya Tishchenko</name>
+    </author>
+    <author>
+      <name>Nicholaos Tsoupas</name>
+    </author>
+    <author>
+      <name>Spyros Tzamarias</name>
+    </author>
+    <author>
+      <name>Alessandro Variola</name>
+    </author>
+    <author>
+      <name>Graziano Venanzoni</name>
+    </author>
+    <author>
+      <name>Eva Vilella</name>
+    </author>
+    <author>
+      <name>Joost Vossebeld</name>
+    </author>
+    <author>
+      <name>Peter Winter</name>
+    </author>
+    <author>
+      <name>Bogdan Wojtsekhowski</name>
+    </author>
+    <author>
+      <name>Eunil Won</name>
+    </author>
+    <author>
+      <name>Konstantin Zioutas</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2501.19123v2</id>
+    <title>Maintaining a Resonance Condition of an RF Spin Rotator Through a Feedback Loop in a Storage Ring</title>
+    <updated>2025-04-15T09:08:31Z</updated>
+    <link href="https://arxiv.org/abs/2501.19123v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2501.19123v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>This paper presents the successful application of a phase-lock feedback system to maintain the resonance condition of a radio frequency (rf) spin rotator (specifically, an rf Wien filter) with respect to a 120 kHz spin precession in the Cooler Synchrotron (COSY) storage ring. Real-time monitoring of the spin precession and the rf Wien filter signal allows the relative phase between the two to be stabilized at an arbitrary setpoint. The feedback system compensates for deviations in the relative phase by adjusting the frequency and/or phase as needed. With this method, a variation in phase relative to the demand phase with a standard deviation of $σ_{Δ\varphi}\approx 0.2\mathrm{rad}$ could be achieved. The system was implemented in two runs aiming at a first direct measurement of the deuteron electric dipole moment in 2018 and 2021. In addition, the difference between a single-bunch beam affected by the spin rotator and a two-bunch system in which only one bunch is exposed to the spin rotator fields is discussed. Both methods have been used during these beam times. The ability to keep the spin precession and the rf fields synchronized is also crucial for future investigations of electric dipole moments of charged particles using storage rings.</summary>
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom" />
+    <published>2025-01-31T13:27:25Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">13 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.acc-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>V. Hejny</name>
+    </author>
+    <author>
+      <name>A. Andres</name>
+    </author>
+    <author>
+      <name>J. Pretz</name>
+    </author>
+    <author>
+      <name>F. Abusaif</name>
+    </author>
+    <author>
+      <name>A. Aggarwal</name>
+    </author>
+    <author>
+      <name>A. Aksentev</name>
+    </author>
+    <author>
+      <name>B. Alberdi</name>
+    </author>
+    <author>
+      <name>L. Barion</name>
+    </author>
+    <author>
+      <name>I. Bekman</name>
+    </author>
+    <author>
+      <name>M. Beyß</name>
+    </author>
+    <author>
+      <name>C. Böhme</name>
+    </author>
+    <author>
+      <name>B. Breitkreutz</name>
+    </author>
+    <author>
+      <name>N. Canale</name>
+    </author>
+    <author>
+      <name>G. Ciullo</name>
+    </author>
+    <author>
+      <name>S. Dymov</name>
+    </author>
+    <author>
+      <name>N. -O. Fröhlich</name>
+    </author>
+    <author>
+      <name>R. Gebel</name>
+    </author>
+    <author>
+      <name>M. Gaisser</name>
+    </author>
+    <author>
+      <name>K. Grigoryev</name>
+    </author>
+    <author>
+      <name>D. Grzonka</name>
+    </author>
+    <author>
+      <name>J. Hetzel</name>
+    </author>
+    <author>
+      <name>O. Javakhishvili</name>
+    </author>
+    <author>
+      <name>A. Kacharava</name>
+    </author>
+    <author>
+      <name>V. Kamerdzhiev</name>
+    </author>
+    <author>
+      <name>S. Karanth</name>
+    </author>
+    <author>
+      <name>I. Keshelashvili</name>
+    </author>
+    <author>
+      <name>A. Kononov</name>
+    </author>
+    <author>
+      <name>K. Laihem</name>
+    </author>
+    <author>
+      <name>A. Lehrach</name>
+    </author>
+    <author>
+      <name>P. Lenisa</name>
+    </author>
+    <author>
+      <name>N. Lomidze</name>
+    </author>
+    <author>
+      <name>B. Lorentz</name>
+    </author>
+    <author>
+      <name>G. Macharashvili</name>
+    </author>
+    <author>
+      <name>A. Magiera</name>
+    </author>
+    <author>
+      <name>D. Mchedlishvili</name>
+    </author>
+    <author>
+      <name>A. Melnikov</name>
+    </author>
+    <author>
+      <name>F. Müller</name>
+    </author>
+    <author>
+      <name>A. Nass</name>
+    </author>
+    <author>
+      <name>N. N. Nikolaev</name>
+    </author>
+    <author>
+      <name>D. Okropiridze</name>
+    </author>
+    <author>
+      <name>A. Pesce</name>
+    </author>
+    <author>
+      <name>A. Piccoli</name>
+    </author>
+    <author>
+      <name>V. Poncza</name>
+    </author>
+    <author>
+      <name>D. Prasuhn</name>
+    </author>
+    <author>
+      <name>F. Rathmann</name>
+    </author>
+    <author>
+      <name>A. Saleev</name>
+    </author>
+    <author>
+      <name>D. Shergelashvili</name>
+    </author>
+    <author>
+      <name>V. Shmakova</name>
+    </author>
+    <author>
+      <name>R. Shankar</name>
+    </author>
+    <author>
+      <name>N. Shurkhno</name>
+    </author>
+    <author>
+      <name>S. Siddique</name>
+    </author>
+    <author>
+      <name>A. Silenko</name>
+    </author>
+    <author>
+      <name>J. Slim</name>
+    </author>
+    <author>
+      <name>H. Soltner</name>
+    </author>
+    <author>
+      <name>R. Stassen</name>
+    </author>
+    <author>
+      <name>E. J. Stephenson</name>
+    </author>
+    <author>
+      <name>H. Ströher</name>
+    </author>
+    <author>
+      <name>M. Tabidze</name>
+    </author>
+    <author>
+      <name>G. Tagliente</name>
+    </author>
+    <author>
+      <name>Y. Valdau</name>
+    </author>
+    <author>
+      <name>M. Vitz</name>
+    </author>
+    <author>
+      <name>T. Wagner</name>
+    </author>
+    <author>
+      <name>A. Wirzba</name>
+    </author>
+    <author>
+      <name>A. Wrońska</name>
+    </author>
+    <author>
+      <name>P. Wüstner</name>
+    </author>
+    <author>
+      <name>M. Żurek</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2411.07251v3</id>
+    <title>Generalization of exact operators of the Foldy-Wouthuysen transformation to arbitrary-spin particles in nonstationary fields</title>
+    <updated>2025-02-22T14:54:58Z</updated>
+    <link href="https://arxiv.org/abs/2411.07251v3" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2411.07251v3" rel="related" type="application/pdf" title="pdf" />
+    <summary>Time-dependent terms in Hamiltonians and equations of motion are rather important for a quantum-mechanical description of particles with arbitrary spins in nonstationary fields. We use the Foldy-Wouthuysen representation which allows one to obtain the Schrödinger picture of relativistic quantum mechanics. We determine exact nonexponential and exponential operators of the Foldy-Wouthuysen transformation for arbitrary-spins particles in the nonstationary case. Some fundamental properties of these operators and the Foldy-Wouthuysen Hamiltonian are also identified.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2024-10-27T18:41:50Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">11 pages. arXiv admin note: substantial text overlap with arXiv:2408.01770</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2408.01770v3</id>
+    <title>Leading correction to the relativistic Foldy-Wouthuysen Hamiltonian</title>
+    <updated>2025-03-09T08:26:19Z</updated>
+    <link href="https://arxiv.org/abs/2408.01770v3" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2408.01770v3" rel="related" type="application/pdf" title="pdf" />
+    <summary>For Dirac particles interacting with external fields, we use the exact operator of the Foldy-Wouthuysen transformation obtained by Eriksen and rigorously derive a leading correction in the weak-field approximation to the known relativistic Foldy-Wouthuysen Hamiltonian. For this purpose, we carry out the operator extraction of a square root in the Eriksen operator. The derived correction is important for the scattering of relativistic particles. Since the description of this scattering by a relativistic wave equation of the second order is more convenient, we determine a general connection between relativistic wave equations of the first and second orders. For Dirac particles, the relativistic wave equation of the second order is obtained with a correction similar to that to the Foldy-Wouthuysen Hamiltonian.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2024-08-03T12:53:41Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">final version, 26 pages. arXiv admin note: text overlap with arXiv:1602.02246</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. A 111, 032210 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.111.032210</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.111.032210" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2407.02788v2</id>
+    <title>Generalized Gouy Rotation of Electron Vortex beams in uniform magnetic fields</title>
+    <updated>2025-06-12T03:53:24Z</updated>
+    <link href="https://arxiv.org/abs/2407.02788v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2407.02788v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>The intrinsic rotation of electron vortex beams, governed by their phase structure, has been experimentally observed in magnetic fields by breaking the beam's cylindrical symmetry. However, conventional Landau states, which predict three fixed angular frequencies, cannot fully account for the existing experimental observations. To address this limitation, we introduce and derive the generalized Gouy rotation angle, which links the Gouy phase of an extended Landau state -- featuring a periodically oscillating beam width -- to the experimentally observed angular variation. In particular, this framework predicts a broader spectrum of angular frequencies and captures the reversal of rotation direction observed in electron vortex beams with negative topological charge. Calculations based on experimental parameters show good agreement with previously published data and are further validated here by numerical simulations using the Chebyshev method. Our results are, in principle, applicable to any system involving electron vortex beams in uniform magnetic fields, and provide a foundation for exploring vortex electrons in Glaser and other nonuniform magnetic fields.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="physics.optics" scheme="http://arxiv.org/schemas/atom" />
+    <published>2024-07-03T03:29:56Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Qi Meng</name>
+    </author>
+    <author>
+      <name>Xuan Liu</name>
+    </author>
+    <author>
+      <name>Wei Ma</name>
+    </author>
+    <author>
+      <name>Zhen Yang</name>
+    </author>
+    <author>
+      <name>Liang Lu</name>
+    </author>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <author>
+      <name>Pengming Zhang</name>
+    </author>
+    <author>
+      <name>Liping Zou</name>
+    </author>
+  </entry>

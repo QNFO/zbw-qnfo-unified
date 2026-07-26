@@ -1,0 +1,230 @@
+﻿<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2512.24341v1</id>
+    <title>Relativistic Lindblad description of the electron's radiative dynamics</title>
+    <updated>2025-12-30T16:49:52Z</updated>
+    <link href="https://arxiv.org/abs/2512.24341v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2512.24341v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>An effective model for describing the relativistic quantum dynamics of a radiating electron is developed via a relativistic generalization of the Lindblad master equation. By incorporating both radiation reaction and vacuum fluctuations into the Dirac equation within an open quantum system framework, our approach captures the Zitterbewegung of the electron, ensuing noncommutativity of its effective spatial coordinates, and provides the quantum analogue of the Landau-Lifshitz (LL) classical equation of motion with radiation reaction. We develop the corresponding phase-space representation via the relativistic Wigner function and derive the semiclassical limit through a Foldy-Wouthuysen transformation. The latter elucidates the signature of quantum vacuum fluctuations in the LL equation, and shows its relationship with the corrected Sokolov equation. Our results offer a robust framework for investigating quantum radiation reaction effects in ultrastrong laser fields.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2025-12-30T16:49:52Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Andre G. Campos</name>
+    </author>
+    <author>
+      <name>Karen Z. Hatsagortsyan</name>
+    </author>
+    <author>
+      <name>Christoph H. Keitel</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2501.06518v1</id>
+    <title>Probability Density in Relativistic Quantum Mechanics</title>
+    <updated>2025-01-11T11:47:41Z</updated>
+    <link href="https://arxiv.org/abs/2501.06518v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2501.06518v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>In the realm of relativistic quantum mechanics, we address a fundamental question: Which one, between the Dirac or the Foldy-Wouthuysen density, accurately provide a probability density for finding a massive particle with spin $1/2$ at a certain position and time. Recently, concerns about the Dirac density's validity have arisen due to the Zitterbewegung phenomenon, characterized by a peculiar fast-oscillating solution of the coordinate operator that disrupts the classical relation among velocity, momentum, and energy. To explore this, we applied Newton and Wigner's method to define proper position operators and their eigenstates in both representations, identifying 'localized states' orthogonal to their spatially displaced counterparts. Our analysis shows that both densities could represent the probability of locating a particle within a few Compton wavelengths. However, a critical analysis of Lorentz transformation properties reveals that only the Dirac density meets all essential physical criteria for a relativistic probability density. These criteria include covariance of the position eigenstate, adherence to a continuity equation, and Lorentz invariance of the probability of finding a particle. Our results provide a clear and consistent interpretation of the probability density for a massive spin-$1/2$ particle in relativistic quantum mechanics.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2025-01-11T11:47:41Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Taeseung Choi</name>
+    </author>
+    <author>
+      <name>Yeong Deok Han</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2111.14058v1</id>
+    <title>Quantum mechanics of fermion confined to a curved surface in Foldy-Wouthuysen representation</title>
+    <updated>2021-11-28T05:37:57Z</updated>
+    <link href="https://arxiv.org/abs/2111.14058v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2111.14058v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>In Foldy-Wouthuysen representation, we deduce the effective quantum mechanics for a particle confined to a curved surface by using the thin-layer quantization scheme. We find that the spin effect caused by confined potential as the results of relativistic correction in the non-relativistic limit. Furthermore, the spin connection appeared in curved surface which depends on curvature contributes a Zeeman-like gap in the relativistic correction term. In addition, the confined potential also induces a curvature-independent energy shift, which is from the zitterbewegung effect. As an example, we apply the effective Hamiltonian to torus surface, in which we obtain expectantly the spin effects related to confined potential. Those results directly demonstrate the scaling of the uncommutation of the non-relativistic limit and the thin-layer quantization formalism</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2021-11-28T05:37:57Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Hao Zhao</name>
+    </author>
+    <author>
+      <name>Yong-Long Wang</name>
+    </author>
+    <author>
+      <name>Cheng-Zhi Ye</name>
+    </author>
+    <author>
+      <name>Run Cheng</name>
+    </author>
+    <author>
+      <name>Guo-Hua Liang</name>
+    </author>
+    <author>
+      <name>Hui Liu</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.105.052220</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.105.052220" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2008.05954v3</id>
+    <title>Zitterbewegung of massless particles</title>
+    <updated>2022-06-11T14:41:57Z</updated>
+    <link href="https://arxiv.org/abs/2008.05954v3" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2008.05954v3" rel="related" type="application/pdf" title="pdf" />
+    <summary>Zitterbewegung of massless particles with an arbitrary spin is analyzed in various representations. Dynamics of the group velocity of a massless particle as a whole and of the corresponding radius vector is determined. This radius vector defines any fixed point of the envelope of the moving wave packet characterizing the particle and its group velocity differs from the group velocities of any points of the wavefront. We consider free massless scalar and Dirac particles, the photon, and massive and massless particles with an arbitrary spin and describe them in different representations. For particles with an arbitrary spin, the generalized Feshbach-Villars representation and the Foldy-Wouthuysen one are used. Zitterbewegung takes place in any representation except for the Foldy-Wouthuysen one. Formulas describing the motion of a "trembling" free particle are the same in any representation. In the Foldy-Wouthuysen representation, the operators of the velocity and momentum of a free particle are proportional and Zitterbewegung does not take place. Since the radius vector (position) and velocity operators are the quantum-mechanical counterparts of the classical position and velocity just in the Foldy-Wouthuysen representation, Zitterbewegung is not observable. The same conclusion has been previously made for free massive particles. For relativistic massive particles with spins 0, 1/2, 1 and massless particles with spins 0, 1/2 in arbitrarily strong electromagnetic fields, independent of the external fields Zitterbewegung does not appear in the Foldy-Wouthuysen representation either. This conclusion is made for leading terms in the Hamiltonian proportional to the zero and first powers of the Planck constant and for such terms proportional to $\hbar^2$ which describe contact interactions.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <published>2020-08-12T14:16:44Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">30 pages, final version. arXiv admin note: text overlap with arXiv:1912.01043</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1912.01043v2</id>
+    <title>Zitterbewegung of bosons</title>
+    <updated>2019-12-10T14:39:35Z</updated>
+    <link href="https://arxiv.org/abs/1912.01043v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1912.01043v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>Zitterbewegung of massive and massless scalar bosons and a massive Proca (spin-1) boson is analyzed. The equations describing the evolution of the velocity and position of the scalar boson in the generalized Feshbach-Villars representation and the corresponding equations for the massive Proca particle in the Sakata-Taketani representation are equivalent to each other and to the well-known equations for the Dirac particle. However, Zitterbewegung does not appear in the Foldy-Wouthuysen representation. Since the position and velocity operators in the Foldy-Wouthuysen representation and their transforms to other representations are the quantum-mechanical counterparts of the corresponding classical variables, Zitterbewegung is not observable.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2019-12-02T19:15:04Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">10 pages, references were added</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1134/S1547477120020193</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S1547477120020193" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1908.00561v2</id>
+    <title>Chiral kinetic theory from the on-shell effective theory: derivation of collision terms</title>
+    <updated>2020-02-14T17:23:41Z</updated>
+    <link href="https://arxiv.org/abs/1908.00561v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1908.00561v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>We show that the on-shell effective theory (OSEFT) is the quantum field theory counterpart of a Foldy-Wouthuysen diagonalization of relativistic quantum mechanics for massless fermions. Thus, it is free of the Zitterbewegung oscillations that would yield an ill-defined meaning to the semiclassical transport approach at short distances if derived from the pure Dirac picture. We present a detailed derivation of the collision terms in the chiral kinetic theory using the OSEFT. Collision integrals are derived up to order 1/E, where E is the energy of an on-shell fermion. At this order, the collision terms depends on the spin tensor of the fermion, and in the presence of chiral imbalance, it describes how a massless fermion of a given helicity interacts differently with the transverse photons of different circular polarization. In order to back up our results, we check that they allow us to reproduce the fermion decay rate in an ultradegenerate plasma with a chiral imbalance computed directly from QED.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <category term="nucl-th" scheme="http://arxiv.org/schemas/atom" />
+    <published>2019-08-01T18:07:14Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">36 pages, 2 figures, title and abstract modified, version largely extended with more details and discussions, results and conclusions unchanged</arxiv:comment>
+    <arxiv:primary_category term="hep-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. D 102, 016003 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Stefano Carignano</name>
+    </author>
+    <author>
+      <name>Cristina Manuel</name>
+    </author>
+    <author>
+      <name>Juan M. Torres-Rincon</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevD.102.016003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.102.016003" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1706.01658v2</id>
+    <title>Position, spin and orbital angular momentum of a relativistic electron</title>
+    <updated>2017-08-03T15:46:52Z</updated>
+    <link href="https://arxiv.org/abs/1706.01658v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1706.01658v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>Motivated by recent interest in relativistic electron vortex states, we revisit the spin and orbital angular momentum properties of Dirac electrons. These are uniquely determined by the choice of the position operator for a relativistic electron. We overview two main approaches discussed in the literature: (i) the projection of operators onto the positive-energy subspace, which removes the zitterbewegung effects and correctly describes spin-orbit interaction effects, and (ii) the use of Newton-Wigner-Foldy-Wouthuysen operators based on the inverse Foldy-Wouthuysen transformation. We argue that the first approach [previously described in application to Dirac vortex beams in K.Y. Bliokh et al., Phys. Rev. Lett. 107, 174802 (2011)] has a more natural physical interpretation, including spin-orbit interactions and a nonsingular zero-mass limit, than the second one [S.M. Barnett, Phys. Rev. Lett. 118, 114802 (2017)].</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2017-06-06T08:48:26Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">10 pages, 1 table, to appear in Phys. Rev. A</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. A 96, 023622 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Konstantin Y. Bliokh</name>
+    </author>
+    <author>
+      <name>Mark R. Dennis</name>
+    </author>
+    <author>
+      <name>Franco Nori</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.96.023622</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.96.023622" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1603.09417v2</id>
+    <title>Stern-Gerlach splitters for lattice quasispin</title>
+    <updated>2016-07-18T06:03:02Z</updated>
+    <link href="https://arxiv.org/abs/1603.09417v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1603.09417v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>We design a Stern-Gerlach apparatus that separates quasispin components on the lattice, without the use of external fields. The effect is engineered using intrinsic parameters, such as hopping amplitudes and on-site potentials. A theoretical description of the apparatus relying on a generalized Foldy-Wouthuysen transformation beyond Dirac points is given. Our results are verified numerically by means of wavepacket evolution, including an analysis of Zitterbewegung on the lattice. The necessary tools for microwave realizations, such as complex hopping amplitudes and chiral effects, are simulated.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2016-03-30T23:50:59Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">10 pages, 11 figures, added closest version to the published one; corrected typos, formulas and figures rearranged, added appendix</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. B 94, 045129 (2016)</arxiv:journal_ref>
+    <author>
+      <name>A. S. Rosado</name>
+    </author>
+    <author>
+      <name>J. A. Franco-Villafañe</name>
+    </author>
+    <author>
+      <name>C. Pineda</name>
+    </author>
+    <author>
+      <name>E. Sadurní</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevB.94.045129</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevB.94.045129" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1306.0479v2</id>
+    <title>Nonrelativistic Limit of the Dirac-Schwarzschild Hamiltonian: Gravitational Zitterbewegung and Gravitational Spin-Orbit Coupling</title>
+    <updated>2013-08-22T05:59:24Z</updated>
+    <link href="https://arxiv.org/abs/1306.0479v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1306.0479v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>We investigate the nonrelativistic limit of the gravitationally coupled Dirac Equation via a Foldy-Wouthuysen transformation. The relativistic correction terms have immediate and obvious physical interpretations in terms of a gravitational zitterbewegung, and a gravitational spin-orbit coupling. We find no direct coupling of the spin vector to the gravitational force, which would otherwise violate parity. The particle-antiparticle symmetry described recently by one of us in [Phys.Rev.A 87 (2013) 032101] is verified on the level of the perturbative corrections accessed by the Foldy-Wouthuysen transformation. The gravitational corrections to the electromagnetic transition current are calculated.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2013-06-03T16:03:54Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">6 pages; RevTeX</arxiv:comment>
+    <arxiv:primary_category term="gr-qc" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys.Rev.A 88 (2013) 022121</arxiv:journal_ref>
+    <author>
+      <name>U. D. Jentschura</name>
+    </author>
+    <author>
+      <name>J. H. Noble</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.88.022121</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.88.022121" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1303.3862v2</id>
+    <title>What is the relativistic spin operator?</title>
+    <updated>2014-04-11T12:37:25Z</updated>
+    <link href="https://arxiv.org/abs/1303.3862v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1303.3862v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>Although the spin is regarded as a fundamental property of the electron, there is no universally accepted spin operator within the framework of relativistic quantum mechanics. We investigate the properties of different proposals for a relativistic spin perator. It is shown that most candidates are lacking essential features of proper angular momentum operators, leading to spurious Zitterbewegung (quivering motion) or violating the angular momentum algebra. Only the Foldy-Wouthuysen operator and the Pryce operator qualify as proper relativistic spin operators. We demonstrate that ground states of highly charged hydrogen-like ions can be utilized to identify a legitimate relativistic spin operator experimentally.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="physics.atom-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2013-03-15T19:02:01Z</published>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">New Journal of Physics, vol. 16, article 043012 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Heiko Bauke</name>
+    </author>
+    <author>
+      <name>Sven Ahrens</name>
+    </author>
+    <author>
+      <name>Christoph H. Keitel</name>
+    </author>
+    <author>
+      <name>Rainer Grobe</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1088/1367-2630/16/4/043012</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1367-2630/16/4/043012" title="doi" />
+  </entry>

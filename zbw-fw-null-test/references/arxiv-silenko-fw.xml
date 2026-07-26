@@ -1,0 +1,175 @@
+﻿<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2411.07251v3</id>
+    <title>Generalization of exact operators of the Foldy-Wouthuysen transformation to arbitrary-spin particles in nonstationary fields</title>
+    <updated>2025-02-22T14:54:58Z</updated>
+    <link href="https://arxiv.org/abs/2411.07251v3" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2411.07251v3" rel="related" type="application/pdf" title="pdf" />
+    <summary>Time-dependent terms in Hamiltonians and equations of motion are rather important for a quantum-mechanical description of particles with arbitrary spins in nonstationary fields. We use the Foldy-Wouthuysen representation which allows one to obtain the Schrödinger picture of relativistic quantum mechanics. We determine exact nonexponential and exponential operators of the Foldy-Wouthuysen transformation for arbitrary-spins particles in the nonstationary case. Some fundamental properties of these operators and the Foldy-Wouthuysen Hamiltonian are also identified.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2024-10-27T18:41:50Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">11 pages. arXiv admin note: substantial text overlap with arXiv:2408.01770</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2408.01770v3</id>
+    <title>Leading correction to the relativistic Foldy-Wouthuysen Hamiltonian</title>
+    <updated>2025-03-09T08:26:19Z</updated>
+    <link href="https://arxiv.org/abs/2408.01770v3" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2408.01770v3" rel="related" type="application/pdf" title="pdf" />
+    <summary>For Dirac particles interacting with external fields, we use the exact operator of the Foldy-Wouthuysen transformation obtained by Eriksen and rigorously derive a leading correction in the weak-field approximation to the known relativistic Foldy-Wouthuysen Hamiltonian. For this purpose, we carry out the operator extraction of a square root in the Eriksen operator. The derived correction is important for the scattering of relativistic particles. Since the description of this scattering by a relativistic wave equation of the second order is more convenient, we determine a general connection between relativistic wave equations of the first and second orders. For Dirac particles, the relativistic wave equation of the second order is obtained with a correction similar to that to the Foldy-Wouthuysen Hamiltonian.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2024-08-03T12:53:41Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">final version, 26 pages. arXiv admin note: text overlap with arXiv:1602.02246</arxiv:comment>
+    <arxiv:primary_category term="quant-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. A 111, 032210 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.111.032210</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.111.032210" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/2305.11879v2</id>
+    <title>Foldy-Wouthuysen transformation and multiwave states of a graphene electron in external fields and free (2+1)-space</title>
+    <updated>2023-10-07T11:57:38Z</updated>
+    <link href="https://arxiv.org/abs/2305.11879v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2305.11879v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>The relativistic Foldy-Wouthuysen transformation is used for an advanced description of planar graphene electrons in external fields and free (2+1)-space. It is shown that the initial Dirac equation should by based on the usual $(4\times4)$ Dirac matrices but not on the reduction of matrix dimensions and the use of $(2\times2)$ Pauli matrices. The latter approach does not agree with the experiment. The spin of graphene electrons is not the one-value spin and takes the values $\pm1/2$. The exact Foldy-Wouthuysen Hamiltonian of a graphene electron in uniform and nonuniform magnetic fields is derived. The exact energy spectrum agreeing with the experiment and exact Foldy-Wouthuysen wave eigenfunctions are obtained. These eigenfunctions describe multiwave (structured) states in (2+1)-space. It is proven that the Hermite-Gauss beams exist even in the free space. In the multiwave Hermite-Gauss states, graphene electrons acquire nonzero effective masses dependent on a quantum number and move with group velocities which are less than the Fermi velocity. Graphene electrons in a static electric field also can exist in the multiwave Hermite-Gauss states defining non-spreading coherent beams. These beams can be accelerated and decelerated.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom" />
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2023-05-07T17:03:00Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">9 pages</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.mes-hall" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1605.09755v2</id>
+    <title>Exact form of the exponential Foldy-Wouthuysen transformation operator for an arbitrary-spin particle</title>
+    <updated>2016-09-03T11:47:42Z</updated>
+    <link href="https://arxiv.org/abs/1605.09755v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1605.09755v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>The exact exponential Foldy-Wouthuysen transformation operator applicable for a particle with an arbitrary spin is derived. It can be successfully utilized for verifying any Foldy-Wouthuysen transformation method based on the exponential operator. When a verified method is relativistic, the relativistic exponential operator should be expanded in the semirelativistic power series. The use of the obtained exponential operator for a derivation of the Foldy-Wouthuysen Hamiltonian makes it possible to check the validity of any other method of the Foldy-Wouthuysen transformation, while this possibility may need a greater computational effort.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2016-05-31T18:22:41Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">14 pages, final version</arxiv:comment>
+    <arxiv:primary_category term="math-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Phys. Rev. A 94, 032104 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.94.032104</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.94.032104" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1602.02246v1</id>
+    <title>General properties of the Foldy-Wouthuysen transformation and applicability of the corrected original Foldy-Wouthuysen method</title>
+    <updated>2016-02-06T12:28:12Z</updated>
+    <link href="https://arxiv.org/abs/1602.02246v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1602.02246v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>General properties of the Foldy-Wouthuysen transformation which is widely used in quantum mechanics and quantum chemistry are considered. Merits and demerits of the original Foldy-Wouthuysen transformation method are analyzed. While this method does not satisfy the Eriksen condition of the Foldy-Wouthuysen transformation, it can be corrected with the use of the Baker-Campbell-Hausdorff formula. We show a possibility of such a correction and propose an appropriate algorithm of calculations. An applicability of the corrected Foldy-Wouthuysen method is restricted by the condition of convergence of a series of relativistic corrections.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2016-02-06T12:28:12Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">19 pages</arxiv:comment>
+    <arxiv:primary_category term="math-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Physical Review A 93, 022108 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.93.022108</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.93.022108" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1501.02052v2</id>
+    <title>General method of the relativistic Foldy-Wouthuysen transformation and proof of validity of the Foldy-Wouthuysen Hamiltonian</title>
+    <updated>2015-02-04T11:26:29Z</updated>
+    <link href="https://arxiv.org/abs/1501.02052v2" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1501.02052v2" rel="related" type="application/pdf" title="pdf" />
+    <summary>A general method of the Foldy-Wouthuysen transformation is developed. This method is applicable to relativistic particles with any spin in arbitrarily strong external fields. It can be used when the de Broglie wavelength is much smaller than the characteristic distance. Contrary to previously developed relativistic methods, the present method satisfies the condition of the exact Foldy-Wouthuysen transformation and is well substantiated. The derived relativistic Foldy-Wouthuysen Hamiltonian is expanded in powers of the Planck constant. In this expansion, terms proportional to the zero and first powers are determined exactly in accordance with the above condition and terms proportional to higher powers are not specified. The obtained result agrees with the corresponding formula for the Foldy-Wouthuysen Hamiltonian previously deduced by an iterative relativistic method and proves the validity of results obtained with this formula.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2015-01-09T07:01:59Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">19 pages, final version</arxiv:comment>
+    <arxiv:primary_category term="math-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Physical Review A 91, 022103 (2015)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1103/PhysRevA.91.022103</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.91.022103" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1308.3760v1</id>
+    <title>Comparative analysis of direct and "step-by-step" Foldy-Wouthuysen transformation methods</title>
+    <updated>2013-08-17T06:38:35Z</updated>
+    <link href="https://arxiv.org/abs/1308.3760v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1308.3760v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>Relativistic methods for the Foldy-Wouthuysen transformation of the ``step-by-step'' type already at the first step give an expression for the Hamilton operator not coinciding with the exact result determined by the Eriksen method. The methods agree for the zeroth and first orders in the Planck constant terms but do not agree for the second and higher-order terms. We analyze the benefits and drawbacks of various methods and establish their applicability boundaries.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2013-08-17T06:38:35Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">20 pages</arxiv:comment>
+    <arxiv:primary_category term="math-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Theoretical and Mathematical Physics, 176(2): 986-998 (2013)</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1007/s11232-013-0086-1</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11232-013-0086-1" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1303.5573v1</id>
+    <title>Validation of the Eriksen Method of the Exact Foldy-Wouthuysen Representation</title>
+    <updated>2013-03-22T10:26:14Z</updated>
+    <link href="https://arxiv.org/abs/1303.5573v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1303.5573v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>The Eriksen method is proven to yield a correct and exact result when a sufficient condition of exact transformation to the Foldy-Wouthuysen (FW) representation is satisfied. Therefore, the Eriksen method is confirmed as valid. This makes it possible to establish the limits within which the approximate "step-by-step" methods are applicable. The latter is done by comparing the relativistic formulas for a Hamiltonian operator in the FW representation (obtained using those methods) and the known expression for the first terms of a series, which defines the expansion of this operator in powers of v/c as found by applying the Eriksen method.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2013-03-22T10:26:14Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">7 pages</arxiv:comment>
+    <arxiv:primary_category term="math-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Physics of Particles and Nuclei Letters 10 (2013) 198</arxiv:journal_ref>
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1134/S154747711303014X</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S154747711303014X" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/1302.2080v1</id>
+    <title>Classical Limit of Relativistic Quantum Mechanical Equations in the Foldy-Wouthuysen Representation</title>
+    <updated>2013-02-08T16:40:39Z</updated>
+    <link href="https://arxiv.org/abs/1302.2080v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/1302.2080v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>It is shown that, under the Wentzel-Kramers-Brillouin approximation conditions, using the Foldy-Wouthuysen representation allows the problem of finding a classical limit of relativistic quantum mechanical equations to be reduced to the replacement of operators in the Hamiltonian and quantum mechanical equations of motion by the respective classical quantities.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom" />
+    <published>2013-02-08T16:40:39Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">6 pages</arxiv:comment>
+    <arxiv:primary_category term="math-ph" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <arxiv:journal_ref xmlns:arxiv="http://arxiv.org/schemas/atom">Physics of Particles and Nuclei Letters 10 (2013) 91</arxiv:journal_ref>
+    <author>
+      <name>A. J. Silenko</name>
+    </author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1134/S1547477113020131</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1134/S1547477113020131" title="doi" />
+  </entry>
+<entry xmlns="http://www.w3.org/2005/Atom">
+    <id>http://arxiv.org/abs/0910.5155v1</id>
+    <title>Foldy-Wouthuysen Transformation and Semiclassical Transition for Relativistic Quantum Mechanics</title>
+    <updated>2009-10-27T16:13:22Z</updated>
+    <link href="https://arxiv.org/abs/0910.5155v1" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/0910.5155v1" rel="related" type="application/pdf" title="pdf" />
+    <summary>  It is shown that the Foldy-Wouthuysen transformation for relativistic particles in strong external fields provides the possibility of obtaining a meaningful classical limit of the relativistic quantum mechanics. The full agreement between quantum and classical theories is proved. The coincidence of the semiclassical equations of motion of particles and their spins with the corresponding classical equations is established. The Niels Bohr's correspondence principle is valid not only in the limit of large spin quantum numbers but also for particles with any spin as well as for spinless particles.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom" />
+    <published>2009-10-27T16:13:22Z</published>
+    <arxiv:comment xmlns:arxiv="http://arxiv.org/schemas/atom">Talk given at the XVI International Congress on Mathematical Physics, Prague, Czech Republic, 3-8 August 2009</arxiv:comment>
+    <arxiv:primary_category term="hep-th" xmlns:arxiv="http://arxiv.org/schemas/atom" />
+    <author>
+      <name>Alexander J. Silenko</name>
+    </author>
+  </entry>
