@@ -3,7 +3,7 @@ title: "Zitterbewegung: From Archimedean Puzzle to Adelic Observable"
 author: "QNFO Research"
 date: "2026-07-26"
 license: "QNFO Unified License Agreement (QNFO-ULA)"
-doi: "pending"
+doi: "10.5281/zenodo.21600628"
 status: "published"
 ---
 
